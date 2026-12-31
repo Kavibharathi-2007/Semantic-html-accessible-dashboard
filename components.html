@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accessible Components</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Accessible UI Components</h1>
+</header>
+
+<main>
+  <section>
+    <h2>Accessible Navigation</h2>
+    <nav aria-label="Component navigation">
+      <a href="index.html">Dashboard</a>
+      <a href="#dialog">Dialog example</a>
+    </nav>
+  </section>
+
+  <section>
+    <h2>Accessible Form</h2>
+    <form>
+      <label for="username">Username</label>
+      <input id="username" name="username" type="text" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <section id="dialog">
+    <h2>Dialog Example</h2>
+    <dialog open aria-labelledby="dialog-title">
+      <h3 id="dialog-title">Information</h3>
+      <p>This is an accessible dialog example.</p>
+    </dialog>
+  </section>
+</main>
+
+<footer>
+  <p>Accessible UI Components</p>
+</footer>
+
+</body>
+</html>
