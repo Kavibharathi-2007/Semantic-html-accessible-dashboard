@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Enterprise Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Enterprise Dashboard</h1>
+  <nav aria-label="Main navigation">
+    <a href="#overview">Overview</a>
+    <a href="#reports">Reports</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="overview">
+    <h2>Dashboard Overview</h2>
+    <p>Welcome to the accessible enterprise dashboard.</p>
+  </section>
+
+  <section id="reports">
+    <h2>Reports</h2>
+    <table>
+      <caption>Monthly Performance</caption>
+      <thead>
+        <tr>
+          <th scope="col">Department</th>
+          <th scope="col">Projects</th>
+          <th scope="col">Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Development</td>
+          <td>12</td>
+          <td>Completed</td>
+        </tr>
+        <tr>
+          <td>Design</td>
+          <td>8</td>
+          <td>In Progress</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Form</h2>
+    <form>
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+</main>
+
+<aside>
+  <h2>Information</h2>
+  <p>Dashboard information and updates.</p>
+</aside>
+
+<footer>
+  <p>Accessible Enterprise Dashboard</p>
+</footer>
+
+</body>
+</html>
