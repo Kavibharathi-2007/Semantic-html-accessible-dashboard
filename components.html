@@ -2,30 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accessible Components</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible UI Components</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<a href="#main-content" class="skip-link">Skip to main content</a>
 
 <header>
   <h1>Accessible UI Components</h1>
 </header>
 
-<main>
-  <section>
-    <h2>Accessible Navigation</h2>
+<main id="main-content">
+
+  <section aria-labelledby="navigation-heading">
+    <h2 id="navigation-heading">Accessible Navigation</h2>
+
     <nav aria-label="Component navigation">
       <a href="index.html">Dashboard</a>
       <a href="#dialog">Dialog example</a>
     </nav>
   </section>
 
-  <section>
-    <h2>Accessible Form</h2>
+  <section aria-labelledby="form-heading">
+    <h2 id="form-heading">Accessible Form</h2>
+
     <form>
       <label for="username">Username</label>
-      <input id="username" name="username" type="text" required>
+      <input id="username" name="username" type="text"
+             autocomplete="username" required>
 
       <label for="message">Message</label>
       <textarea id="message" name="message" required></textarea>
@@ -34,13 +40,15 @@
     </form>
   </section>
 
-  <section id="dialog">
-    <h2>Dialog Example</h2>
+  <section id="dialog" aria-labelledby="dialog-heading">
+    <h2 id="dialog-heading">Dialog Example</h2>
+
     <dialog open aria-labelledby="dialog-title">
       <h3 id="dialog-title">Information</h3>
       <p>This is an accessible dialog example.</p>
     </dialog>
   </section>
+
 </main>
 
 <footer>
